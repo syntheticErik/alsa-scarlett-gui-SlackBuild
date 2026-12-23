@@ -1,7 +1,7 @@
 # alsa-scarlett-gui SlackBuild
 
 SlackBuild for [alsa-scarlett-gui](https://github.com/geoffreybennett/alsa-scarlett-gui)
-1.0beta9 by Geoffrey Bennett, a GTK4 control panel for Focusrite
+by Geoffrey Bennett, a GTK4 control panel for Focusrite
 Scarlett 2nd, 3rd and 4th Gen, Clarett USB, Clarett+ and Vocaster
 interfaces.
 
