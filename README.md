@@ -15,14 +15,6 @@ It follows SlackBuilds.org conventions.
   for the Scarlett 4th Gen 16i16, 18i16 and 18i20, which use the FCP
   driver (kernel 6.14+) and need fcp-server running
 
-## Building
-
-Download the source tarball listed in `alsa-scarlett-gui.info` into
-this directory, then as root:
-
-    ./alsa-scarlett-gui.SlackBuild
-    installpkg /tmp/alsa-scarlett-gui-1.0beta9-*_SBo.tgz
-
 ## Notes
 
 Your user must be in the `audio` group to control the interface.
