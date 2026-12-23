@@ -1,0 +1,19 @@
+# HOW TO EDIT THIS FILE:
+# The "handy ruler" below makes it easier to edit a package description.
+# Line up the first '|' above the ':' following the base package name, and
+# the '|' on the right side marks the last column you can put a character in.
+# You must make exactly 11 lines for the formatting to be correct.  It's also
+# customary to leave one space after the ':' except on otherwise blank lines.
+
+                 |-----handy-ruler------------------------------------------------------|
+alsa-scarlett-gui: alsa-scarlett-gui (control panel for Focusrite interfaces)
+alsa-scarlett-gui:
+alsa-scarlett-gui: A GTK4 control panel for Focusrite Scarlett 2nd, 3rd and 4th Gen,
+alsa-scarlett-gui: Clarett USB, Clarett+ and Vocaster interfaces. It controls the
+alsa-scarlett-gui: routing, mixer, input and output settings, and handles firmware
+alsa-scarlett-gui: updates.
+alsa-scarlett-gui:
+alsa-scarlett-gui: The Scarlett 4th Gen 16i16, 18i16 and 18i20 also need fcp-support.
+alsa-scarlett-gui:
+alsa-scarlett-gui: Homepage: https://github.com/geoffreybennett/alsa-scarlett-gui
+alsa-scarlett-gui:

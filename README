@@ -1,0 +1,18 @@
+alsa-scarlett-gui is a GTK4 control panel for Focusrite Scarlett 2nd,
+3rd and 4th Gen, Clarett USB, Clarett+ and Vocaster interfaces. It
+controls routing, the mixer, input and output settings, and firmware
+updates.
+
+Optional dependency: fcp-support. The Scarlett 4th Gen 16i16, 18i16 and
+18i20 use the FCP driver (kernel 6.14+), which needs fcp-server running
+before this application can control them.
+
+Firmware updates need the firmware files in /usr/lib/firmware/scarlett2
+or /usr/lib/firmware/scarlett4, from
+https://github.com/geoffreybennett/scarlett2-firmware or
+https://github.com/geoffreybennett/scarlett4-firmware
+
+If interface settings change when it is plugged in or the system boots,
+ALSA's own state restore is overwriting them. See FAQ.md in
+/usr/doc/alsa-scarlett-gui-1.0beta9; on Slackware that means
+"chmod -x /etc/rc.d/rc.alsa" and removing /var/lib/alsa/asound.state.
